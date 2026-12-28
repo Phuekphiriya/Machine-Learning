@@ -1,3 +1,0 @@
-model,accuracy,precision,recall,f1,depth,n_leaves
-baseline,0.4048,0.4036,0.4053,0.4043,27,1594
-tuned,0.4476,0.4373,0.4485,0.434,8,81
